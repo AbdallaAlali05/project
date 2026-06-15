@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Details</title>
+</head>
+<body>
+    <h1>{{ course.name }}</h1>
+
+    {% for question in questions %}
+        <p>{{ question.question_text }}</p>
+    {% endfor %}
+
+</body>
+</html>
